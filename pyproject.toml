@@ -1,0 +1,17 @@
+[project]
+name = "intelligent-document-extractor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ollama>=0.6.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.3",
+    "pdfplumber>=0.11.9",
+    "pydantic>=2.13.4",
+    "pytest>=9.0.3",
+    "reportlab>=4.5.1",
+    "ruff>=0.15.15",
+    "streamlit>=1.58.0",
+]
